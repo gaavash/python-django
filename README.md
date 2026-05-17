@@ -1,4 +1,5 @@
 🐍 Django CRUD Blog Application
+
 A simple and efficient CRUD (Create, Read, Update, Delete) web application built using Python and the Django framework. This project demonstrates the fundamentals of backend web development, database management, and dynamic content handling using Django’s MVT architecture.
 The application allows users to create, view, update, and delete blog posts through a clean and structured interface.
 🚀 Features
